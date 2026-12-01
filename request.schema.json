@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "image_width": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "image_height": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "ratio_width": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "ratio_height": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "focal_x": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "focal_y": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100000
+    }
+  },
+  "required": [
+    "image_width",
+    "image_height",
+    "ratio_width",
+    "ratio_height",
+    "focal_x",
+    "focal_y"
+  ],
+  "additionalProperties": false
+}

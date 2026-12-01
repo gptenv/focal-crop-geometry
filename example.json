@@ -1,0 +1,22 @@
+{
+  "request": {
+    "image_width": 1200,
+    "image_height": 800,
+    "ratio_width": 1,
+    "ratio_height": 1,
+    "focal_x": 1000,
+    "focal_y": 300
+  },
+  "result": {
+    "crop": {
+      "x": 400,
+      "y": 0,
+      "width": 800,
+      "height": 800
+    },
+    "focal_in_crop": {
+      "x": 600,
+      "y": 300
+    }
+  }
+}
